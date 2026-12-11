@@ -1,0 +1,28 @@
+{
+  "name": "suburb-experts-crm-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Suburb Experts CRM front end. React, Vite and Tailwind.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext js,jsx",
+    "deploy": "npm run build && firebase deploy --only hosting"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/container-queries": "^0.1.1",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.20",
+    "lru-cache": "^6.0.0",
+    "postcss": "^8.4.47",
+    "postcss-selector-parser": "^7.1.4",
+    "tailwindcss": "^3.4.13",
+    "vite": "^5.4.8"
+  }
+}
