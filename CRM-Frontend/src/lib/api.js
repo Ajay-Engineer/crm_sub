@@ -9,7 +9,7 @@
  * people's financial positions. The cost is that a page refresh signs you out
  * until the refresh call completes, which is the right trade.
  */
-export const API_BASE = (import.meta.env.VITE_API_BASE || 'https://crm-suburb-pv1l.onrender.com').replace(/\/$/, '');
+export const API_BASE = (import.meta.env.VITE_API_BASE || 'https://crm-sub.onrender.com').replace(/\/$/, '');
 const BASE = API_BASE;
 
 const ACCESS_KEY = 'se_crm_access_token';
